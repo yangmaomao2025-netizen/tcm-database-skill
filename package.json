@@ -1,0 +1,55 @@
+{
+  "id": "tcm-database",
+  "name": "TCM Database Assistant",
+  "version": "1.0.0",
+  "description": "中医药数据库检索工具，用于查询中药成分、靶点、药理作用、方剂组成、中药功效等",
+  "entryPoint": "index.js",
+  "permissions": ["web"],
+  "keywords": [
+    "tcm",
+    "中医药",
+    "中药",
+    "成分",
+    "靶点",
+    "方剂",
+    "tcmsp",
+    "tcmid",
+    "traditional chinese medicine"
+  ],
+  "author": "OpenClaw Community",
+  "license": "MIT",
+  "homepage": "https://github.com/openclaw/skills/tree/main/skills/tcm-database",
+  "engines": {
+    "openclaw": ">=2026.0.0"
+  },
+  "clawdbot": {
+    "emoji": "🌿",
+    "requires": {
+      "bins": [],
+      "env": [],
+      "os": ["linux", "darwin", "win32"],
+      "apiKeys": []
+    },
+    "install": []
+  },
+  "categories": [
+    "research",
+    "medical",
+    "tcm",
+    "chinese medicine"
+  ],
+  "examples": [
+    {
+      "description": "Search herb components",
+      "command": "查询中药成分: 丹参"
+    },
+    {
+      "description": "Search herb targets",
+      "command": "查询中药靶点: 人参皂苷"
+    },
+    {
+      "description": "Search formula composition",
+      "command": "查询方剂组成: 六味地黄丸"
+    }
+  ]
+}
